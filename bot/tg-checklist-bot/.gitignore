@@ -1,0 +1,34 @@
+# Папки "модули" / "modules"
+модули/
+modules/
+
+# Залежності
+node_modules/
+
+# Енви
+.env
+.env.*
+!.env.example
+
+# Next.js / Vercel
+.next/
+out/
+.vercel/
+
+# Кеш/білди
+dist/
+coverage/
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Редактори/ОС
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
